@@ -23,4 +23,4 @@ For Q3, follow the [API lab](API/api_summary.md). The [portfolio page](index.htm
 
 ## Evidence to add
 
-Place your own captures in [Screenshots](Screenshots/) and link each image here after adding it. Expected filenames are `backup_demo.png`, `github_profile.png` and `linkedin_profile.png`. Check that terminal output and screenshots are suitable for a public repository. Add your one-page résumé at `Portfolio/resume.pdf` and your confirmed public profile links before submitting.
+Place your own captures in [Screenshots](Screenshots/) and link each image here after adding it. Expected filenames are `backup_demo.png`, `github_profile.png` and `linkedin_profile.png`. Check that terminal output and screenshots are suitable for a public repository. Complete the education and contact fields in the [one-page résumé](Portfolio/resume.pdf), review the [proposed learning roadmap](Portfolio/learning_roadmap.md), and add your confirmed university, batch and profile links to the site before submitting.

@@ -14,7 +14,7 @@ topology=$(lscpu -p=SOCKET,CORE)
 awk -F, '!/^#/ && !seen[$1 "," $2]++ { count++ } END { print "Physical cores: " count }' <<< "$topology"
 memory=$(free -h)
 awk '/^Mem:/ { print "Memory total: " $2 "\nMemory used:  " $3 }' <<< "$memory"
-printf '\nTop 3 processes by CPU\n    PID COMMAND         %%CPU\n'
-processes=$(ps -eo pid=,comm=,pcpu=)
-sort -k3,3nr <<< "$processes" | head -n 3
+printf '\nTop 3 processes by CPU\n%%CPU     PID COMMAND\n'
+processes=$(ps -eo pcpu=,pid=,comm=)
+sort -k1,1nr <<< "$processes" | head -n 3
 printf '\nReport generated successfully.\n'
