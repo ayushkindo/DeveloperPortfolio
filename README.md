@@ -7,7 +7,9 @@ A first-semester computer science portfolio for [@ayushkindo](https://github.com
 | [Linux](Linux/) | System profile, binary arithmetic and command capture |
 | [Shell scripts](ShellScripts/) | System report and timestamped folder backup |
 | [API](API/) | GitHub profile and public post data, jq queries and a Python summary |
-| [Portfolio](Portfolio/) | Semester roadmap and résumé preparation |
+| [Portfolio](Portfolio/) | Semester roadmap and one-page technical résumé |
+
+[Capstone plan and live demonstration checklist](CAPSTONE_PLAN.md) · [LinkedIn](https://www.linkedin.com/in/ayushkindo) · [Portfolio website](https://ayushkindo.github.io/DeveloperPortfolio/)
 
 ## Run the labs
 
@@ -21,6 +23,13 @@ export STUDENT_NAME="Your display name" STUDENT_ROLL="Your roll number"
 
 For Q3, follow the [API lab](API/api_summary.md). The [portfolio page](index.html) works as a static site.
 
-## Evidence to add
+## Lab evidence
 
-Place your own captures in [Screenshots](Screenshots/) and link each image here after adding it. Expected filenames are `backup_demo.png`, `github_profile.png` and `linkedin_profile.png`. Check that terminal output and screenshots are suitable for a public repository. Complete the education and contact fields in the [one-page résumé](Portfolio/resume.pdf), review the [proposed learning roadmap](Portfolio/learning_roadmap.md), and add your confirmed university, batch and profile links to the site before submitting.
+| Evidence | What it shows |
+| --- | --- |
+| [Compilation workflow](Screenshots/compilation_workflow.png) | Page 1 of the Lab 1 compilation report, showing the path from C source to CPU execution. |
+| [Backup demonstration](Screenshots/backup_demo.png) | A fresh run of the repository backup script showing the archive name and size. |
+| [API terminal](Screenshots/api_jq.png) | Lab 3 Q3.5, page 2. The same public post appears as raw JSON, formatted JSON and a list of keys. |
+| [GitHub profile](Screenshots/github_profile.png) and [LinkedIn profile](Screenshots/linkedin_profile.png) | Historical Lab 4 Q4.1 captures, pages 4 and 3. Refresh these after pinning or listing the capstone. |
+
+The Linux output includes public excerpts from the workspace. Run the commands locally for the full live view.
