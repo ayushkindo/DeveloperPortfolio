@@ -1,3 +1,3 @@
 # Screenshot evidence
 
-See the [annotated evidence table](../README.md#lab-evidence) for each image and its source.
+[Browse the screenshots by lab, exercise and topic](LabArchive/README.md). The [portfolio overview](../README.md#lab-evidence) links the submission captures.
