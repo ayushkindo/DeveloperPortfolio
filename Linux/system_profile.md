@@ -1,13 +1,13 @@
 # Linux workstation
 
-Fill in the second column from the workstation used for the live demonstration.
+Workstation snapshot from the capstone run. Available memory changes during use.
 
 | Component | Specification |
 | --- | --- |
-| CPU model and physical cores | Run `lscpu`. Record Model name and cores per socket × sockets. |
-| Total and available RAM | Read the total and available columns of the Mem row in `free -h`. |
-| Primary storage size and type | Use `lsblk -o NAME,SIZE,TYPE,ROTA,MOUNTPOINTS`. Find the disk containing the root filesystem. For virtual storage, record the physical type as unknown unless verified on the host. |
-| Operating system and kernel | Read PRETTY_NAME in `/etc/os-release` and the kernel release in `uname -a`. |
+| CPU | AMD Ryzen 7 260 with Radeon 780M Graphics, 8 physical cores |
+| RAM | 14Gi total, 9.0Gi available |
+| Primary storage | 953.9 GiB NVMe SSD (nvme0n1, non-rotational, contains the Linux boot partition) |
+| Operating system | Bazzite 45 (Kinoite), kernel 7.3.5-ogc3.1.fc45.x86_64 |
 
 ## Binary Number Representation
 
