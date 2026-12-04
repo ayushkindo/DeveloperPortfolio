@@ -9,6 +9,8 @@ A first-semester computer science portfolio for [@ayushkindo](https://github.com
 | [API](API/) | GitHub profile and public post data, jq queries and a Python summary |
 | [Portfolio](Portfolio/) | Semester roadmap and one-page technical résumé |
 
+[Six-page submission report](Portfolio/Capstone_Report.pdf) · [81-page evidence archive](Portfolio/Capstone_Evidence_Archive.pdf) · [Browse screenshots by lab and topic](Screenshots/LabArchive/README.md)
+
 [Capstone plan and live demonstration checklist](CAPSTONE_PLAN.md) · [LinkedIn](https://www.linkedin.com/in/ayushkindo) · [Portfolio website](https://ayushkindo.github.io/DeveloperPortfolio/)
 
 ## Run the labs
@@ -33,3 +35,10 @@ For Q3, follow the [API lab](API/api_summary.md). The [portfolio page](index.htm
 | [GitHub profile](Screenshots/github_profile.png) and [LinkedIn profile](Screenshots/linkedin_profile.png) | Historical Lab 4 Q4.1 captures, pages 4 and 3. Refresh these after pinning or listing the capstone. |
 
 The Linux output includes public excerpts from the workspace. Run the commands locally for the full live view.
+
+## Semester lab PDFs
+
+- [Lab 01 — Computer System Exploration & Binary Representation](Lab-01/Lab-01.pdf)
+- [Lab 02 — Linux Environment & Shell Scripting](Lab-02/Lab-02.pdf)
+- [Lab 03 — GitHub Collaboration & API Interaction](Lab-03/Lab-03.pdf)
+- [Lab 04 — Developer Portfolio & Career Roadmap](Lab-04/Lab-04.pdf)
